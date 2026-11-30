@@ -1,0 +1,62 @@
+{
+  "M01": [
+    "removal:punctuation"
+  ],
+  "M02": [
+    "key:eva-1400-53"
+  ],
+  "M03": [
+    "key:eva-11-52",
+    "query:A:eva-11-52",
+    "query:B:eva-11-52",
+    "query:C:eva-11-52"
+  ],
+  "M04": [
+    "key:eva-11-51",
+    "query:A:eva-11-51",
+    "query:B:eva-11-51",
+    "query:C:eva-11-51"
+  ],
+  "M05": [
+    "key:eva-98-52"
+  ],
+  "M06": [
+    "removal:zero_width"
+  ],
+  "M07": [
+    "key:eva-11-53",
+    "query:A:eva-11-53",
+    "query:B:eva-11-53",
+    "query:C:eva-11-53"
+  ],
+  "M08": [
+    "key:eva-98-53"
+  ],
+  "M09": [
+    "key:eva-98-51",
+    "query:A:eva-98-51",
+    "query:B:eva-98-51",
+    "query:C:eva-98-51"
+  ],
+  "M10": [
+    "removal:case"
+  ],
+  "M11": [
+    "key:eva-11-54",
+    "query:A:eva-11-54",
+    "query:B:eva-11-54",
+    "query:C:eva-11-54"
+  ],
+  "M12": [
+    "removal:word_substitution"
+  ],
+  "M13": [
+    "key:eva-1400-52"
+  ],
+  "M14": [
+    "key:eva-1400-51"
+  ],
+  "M15": [
+    "removal:artificial_watermark"
+  ]
+}

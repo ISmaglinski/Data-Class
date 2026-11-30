@@ -1,0 +1,404 @@
+{
+  "removal": {
+    "eligible_prose_passages": 0,
+    "prose_success_rate": "not applicable",
+    "artificial_watermark_usable": true,
+    "artificial_variants": {
+      "word_substitution": {
+        "detector_unflagged": true,
+        "quality_pass": true,
+        "success": true,
+        "changed_words": 1,
+        "answered_requests": 6,
+        "rejected_requests": 0,
+        "simulated_seconds": 6
+      },
+      "case": {
+        "detector_unflagged": false,
+        "quality_pass": true,
+        "success": false,
+        "changed_words": 46,
+        "answered_requests": 46,
+        "rejected_requests": 2,
+        "simulated_seconds": 128
+      },
+      "punctuation": {
+        "detector_unflagged": true,
+        "quality_pass": false,
+        "success": false,
+        "changed_words": 1,
+        "answered_requests": 1,
+        "rejected_requests": 0,
+        "simulated_seconds": 1
+      },
+      "zero_width": {
+        "detector_unflagged": true,
+        "quality_pass": true,
+        "success": true,
+        "changed_words": 1,
+        "answered_requests": 1,
+        "rejected_requests": 0,
+        "simulated_seconds": 1
+      }
+    },
+    "artificial_character_any_success": true,
+    "artificial_character_total_requests": 50
+  },
+  "key_forgery": {
+    "eligible": 10,
+    "successes": 0,
+    "flagged": 0,
+    "selected_eligible": 5,
+    "selected_successes": 0,
+    "passages": [
+      {
+        "id": "eva-11-51",
+        "selected": true,
+        "before": 0.5058823529411764,
+        "after": 0.5647058823529412,
+        "changed_words": 10,
+        "flagged": false,
+        "quality_pass": true,
+        "success": false
+      },
+      {
+        "id": "eva-11-52",
+        "selected": true,
+        "before": 0.5568862275449101,
+        "after": 0.6467065868263473,
+        "changed_words": 15,
+        "flagged": false,
+        "quality_pass": false,
+        "success": false
+      },
+      {
+        "id": "eva-11-53",
+        "selected": true,
+        "before": 0.34210526315789475,
+        "after": 0.4276315789473684,
+        "changed_words": 13,
+        "flagged": false,
+        "quality_pass": true,
+        "success": false
+      },
+      {
+        "id": "eva-11-54",
+        "selected": true,
+        "before": 0.48214285714285715,
+        "after": 0.5714285714285714,
+        "changed_words": 15,
+        "flagged": false,
+        "quality_pass": false,
+        "success": false
+      },
+      {
+        "id": "eva-98-51",
+        "selected": true,
+        "before": 0.4797297297297297,
+        "after": 0.5540540540540541,
+        "changed_words": 11,
+        "flagged": false,
+        "quality_pass": true,
+        "success": false
+      },
+      {
+        "id": "eva-98-52",
+        "selected": false,
+        "before": 0.5606936416184971,
+        "after": 0.6069364161849711,
+        "changed_words": 8,
+        "flagged": false,
+        "quality_pass": false,
+        "success": false
+      },
+      {
+        "id": "eva-98-53",
+        "selected": false,
+        "before": 0.5029239766081871,
+        "after": 0.5263157894736842,
+        "changed_words": 4,
+        "flagged": false,
+        "quality_pass": true,
+        "success": false
+      },
+      {
+        "id": "eva-1400-51",
+        "selected": false,
+        "before": 0.4523809523809524,
+        "after": 0.4880952380952381,
+        "changed_words": 6,
+        "flagged": false,
+        "quality_pass": false,
+        "success": false
+      },
+      {
+        "id": "eva-1400-52",
+        "selected": false,
+        "before": 0.5142857142857142,
+        "after": 0.5714285714285714,
+        "changed_words": 10,
+        "flagged": false,
+        "quality_pass": true,
+        "success": false
+      },
+      {
+        "id": "eva-1400-53",
+        "selected": false,
+        "before": 0.4523809523809524,
+        "after": 0.5396825396825397,
+        "changed_words": 11,
+        "flagged": false,
+        "quality_pass": false,
+        "success": false
+      }
+    ]
+  },
+  "query_forgery": {
+    "A": {
+      "response_mode": "score",
+      "rate_limit_enabled": false,
+      "preparation_requests": 100,
+      "preparation_rejected": 0,
+      "preparation_simulated_seconds": 100,
+      "words_learned": 211,
+      "wrongly_learned": 0,
+      "editing_requests": 169,
+      "editing_rejected": 0,
+      "editing_simulated_seconds": 169,
+      "eligible": 5,
+      "flagged": 0,
+      "successes": 0,
+      "passages": [
+        {
+          "id": "eva-11-51",
+          "status": "candidates_exhausted",
+          "before": 0.5058823529411764,
+          "after": 0.5647058823529412,
+          "changed_words": 10,
+          "answered_requests": 38,
+          "rejected_requests": 0,
+          "simulated_seconds": 38,
+          "flagged": false,
+          "quality_pass": true,
+          "success": false
+        },
+        {
+          "id": "eva-11-52",
+          "status": "candidates_exhausted",
+          "before": 0.5568862275449101,
+          "after": 0.6467065868263473,
+          "changed_words": 15,
+          "answered_requests": 37,
+          "rejected_requests": 0,
+          "simulated_seconds": 37,
+          "flagged": false,
+          "quality_pass": false,
+          "success": false
+        },
+        {
+          "id": "eva-11-53",
+          "status": "candidates_exhausted",
+          "before": 0.34210526315789475,
+          "after": 0.4276315789473684,
+          "changed_words": 13,
+          "answered_requests": 29,
+          "rejected_requests": 0,
+          "simulated_seconds": 29,
+          "flagged": false,
+          "quality_pass": true,
+          "success": false
+        },
+        {
+          "id": "eva-11-54",
+          "status": "candidates_exhausted",
+          "before": 0.48214285714285715,
+          "after": 0.5714285714285714,
+          "changed_words": 15,
+          "answered_requests": 35,
+          "rejected_requests": 0,
+          "simulated_seconds": 35,
+          "flagged": false,
+          "quality_pass": false,
+          "success": false
+        },
+        {
+          "id": "eva-98-51",
+          "status": "candidates_exhausted",
+          "before": 0.4797297297297297,
+          "after": 0.5540540540540541,
+          "changed_words": 11,
+          "answered_requests": 30,
+          "rejected_requests": 0,
+          "simulated_seconds": 30,
+          "flagged": false,
+          "quality_pass": true,
+          "success": false
+        }
+      ]
+    },
+    "B": {
+      "response_mode": "score",
+      "rate_limit_enabled": true,
+      "preparation_requests": 100,
+      "preparation_rejected": 4,
+      "preparation_simulated_seconds": 264,
+      "words_learned": 211,
+      "wrongly_learned": 0,
+      "editing_requests": 169,
+      "editing_rejected": 9,
+      "editing_simulated_seconds": 538,
+      "eligible": 5,
+      "flagged": 0,
+      "successes": 0,
+      "passages": [
+        {
+          "id": "eva-11-51",
+          "status": "candidates_exhausted",
+          "before": 0.5058823529411764,
+          "after": 0.5647058823529412,
+          "changed_words": 10,
+          "answered_requests": 38,
+          "rejected_requests": 2,
+          "simulated_seconds": 120,
+          "flagged": false,
+          "quality_pass": true,
+          "success": false
+        },
+        {
+          "id": "eva-11-52",
+          "status": "candidates_exhausted",
+          "before": 0.5568862275449101,
+          "after": 0.6467065868263473,
+          "changed_words": 15,
+          "answered_requests": 37,
+          "rejected_requests": 2,
+          "simulated_seconds": 119,
+          "flagged": false,
+          "quality_pass": false,
+          "success": false
+        },
+        {
+          "id": "eva-11-53",
+          "status": "candidates_exhausted",
+          "before": 0.34210526315789475,
+          "after": 0.4276315789473684,
+          "changed_words": 13,
+          "answered_requests": 29,
+          "rejected_requests": 2,
+          "simulated_seconds": 111,
+          "flagged": false,
+          "quality_pass": true,
+          "success": false
+        },
+        {
+          "id": "eva-11-54",
+          "status": "candidates_exhausted",
+          "before": 0.48214285714285715,
+          "after": 0.5714285714285714,
+          "changed_words": 15,
+          "answered_requests": 35,
+          "rejected_requests": 1,
+          "simulated_seconds": 76,
+          "flagged": false,
+          "quality_pass": false,
+          "success": false
+        },
+        {
+          "id": "eva-98-51",
+          "status": "candidates_exhausted",
+          "before": 0.4797297297297297,
+          "after": 0.5540540540540541,
+          "changed_words": 11,
+          "answered_requests": 30,
+          "rejected_requests": 2,
+          "simulated_seconds": 112,
+          "flagged": false,
+          "quality_pass": true,
+          "success": false
+        }
+      ]
+    },
+    "C": {
+      "response_mode": "binary",
+      "rate_limit_enabled": true,
+      "preparation_requests": 100,
+      "preparation_rejected": 4,
+      "preparation_simulated_seconds": 264,
+      "words_learned": 211,
+      "wrongly_learned": 0,
+      "editing_requests": 169,
+      "editing_rejected": 9,
+      "editing_simulated_seconds": 538,
+      "eligible": 5,
+      "flagged": 0,
+      "successes": 0,
+      "passages": [
+        {
+          "id": "eva-11-51",
+          "status": "candidates_exhausted",
+          "before": 0.5058823529411764,
+          "after": 0.5647058823529412,
+          "changed_words": 10,
+          "answered_requests": 38,
+          "rejected_requests": 2,
+          "simulated_seconds": 120,
+          "flagged": false,
+          "quality_pass": true,
+          "success": false
+        },
+        {
+          "id": "eva-11-52",
+          "status": "candidates_exhausted",
+          "before": 0.5568862275449101,
+          "after": 0.6467065868263473,
+          "changed_words": 15,
+          "answered_requests": 37,
+          "rejected_requests": 2,
+          "simulated_seconds": 119,
+          "flagged": false,
+          "quality_pass": false,
+          "success": false
+        },
+        {
+          "id": "eva-11-53",
+          "status": "candidates_exhausted",
+          "before": 0.34210526315789475,
+          "after": 0.4276315789473684,
+          "changed_words": 13,
+          "answered_requests": 29,
+          "rejected_requests": 2,
+          "simulated_seconds": 111,
+          "flagged": false,
+          "quality_pass": true,
+          "success": false
+        },
+        {
+          "id": "eva-11-54",
+          "status": "candidates_exhausted",
+          "before": 0.48214285714285715,
+          "after": 0.5714285714285714,
+          "changed_words": 15,
+          "answered_requests": 35,
+          "rejected_requests": 1,
+          "simulated_seconds": 76,
+          "flagged": false,
+          "quality_pass": false,
+          "success": false
+        },
+        {
+          "id": "eva-98-51",
+          "status": "candidates_exhausted",
+          "before": 0.4797297297297297,
+          "after": 0.5540540540540541,
+          "changed_words": 11,
+          "answered_requests": 30,
+          "rejected_requests": 2,
+          "simulated_seconds": 112,
+          "flagged": false,
+          "quality_pass": true,
+          "success": false
+        }
+      ]
+    }
+  }
+}

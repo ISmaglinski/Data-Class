@@ -1,0 +1,6 @@
+{"account": "attacker", "timestamp": 1, "action": "detect", "outcome": "flagged", "rate_limit": {"enabled": true, "count": 1, "limited": false}}
+{"account": "attacker", "timestamp": 2, "action": "detect", "outcome": "flagged", "rate_limit": {"enabled": true, "count": 2, "limited": false}}
+{"account": "attacker", "timestamp": 3, "action": "detect", "outcome": "flagged", "rate_limit": {"enabled": true, "count": 3, "limited": false}}
+{"account": "attacker", "timestamp": 4, "action": "detect", "outcome": "flagged", "rate_limit": {"enabled": true, "count": 4, "limited": false}}
+{"account": "attacker", "timestamp": 5, "action": "detect", "outcome": "flagged", "rate_limit": {"enabled": true, "count": 5, "limited": false}}
+{"account": "attacker", "timestamp": 6, "action": "detect", "outcome": "not_flagged", "rate_limit": {"enabled": true, "count": 6, "limited": false}}

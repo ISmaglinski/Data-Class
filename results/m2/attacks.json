@@ -1,0 +1,2094 @@
+{
+  "budgets": {
+    "query_requests_per_passage": 100,
+    "preparation_requests": 100,
+    "seconds_per_passage": 900,
+    "character_tests": "one shared budget of 100 answered requests"
+  },
+  "simulated_seconds_per_request": 1,
+  "removal": {
+    "eligible_prose_passages": [],
+    "prose_success_rate": "not applicable",
+    "artificial_example": {
+      "original": "data\\attacks\\artificial\\original.txt",
+      "watermarked": "data/versions/artificial-removal/output.txt",
+      "watermark_changes": [
+        {
+          "original_word_index": 13,
+          "before": "thought",
+          "after": "believed"
+        },
+        {
+          "original_word_index": 11,
+          "before": "quiet",
+          "after": "silent"
+        },
+        {
+          "original_word_index": 9,
+          "before": "dark",
+          "after": "dim"
+        },
+        {
+          "original_word_index": 3,
+          "before": "said",
+          "after": "remarked"
+        }
+      ],
+      "starting_score": {
+        "green_fraction": 0.6521739130434783,
+        "flagged": true,
+        "total_words": 46
+      },
+      "margin_above_threshold": 0.0021739130434782483
+    },
+    "variants": {
+      "word_substitution": {
+        "status": "unflagged",
+        "path": "data\\attacks\\removal\\word_substitution.txt",
+        "changes": [
+          {
+            "before": "looked",
+            "after": "gazed",
+            "occurrences": 1
+          }
+        ],
+        "changed_words": 1,
+        "last_response": {
+          "flagged": false,
+          "green_fraction": 0.63
+        },
+        "answered_requests": 6,
+        "rejected_requests": 0,
+        "simulated_seconds": 6,
+        "compute_seconds": 0.05201779998606071,
+        "hidden_final": {
+          "green_fraction": 0.6304347826086957,
+          "flagged": false,
+          "total_words": 46
+        }
+      },
+      "case": {
+        "status": "words_exhausted",
+        "path": "data\\attacks\\removal\\case.txt",
+        "changed_words": 46,
+        "last_response": {
+          "flagged": true,
+          "green_fraction": 0.652
+        },
+        "answered_requests": 46,
+        "rejected_requests": 2,
+        "simulated_seconds": 128,
+        "compute_seconds": 0.3658331999904476,
+        "hidden_final": {
+          "green_fraction": 0.6521739130434783,
+          "flagged": true,
+          "total_words": 46
+        }
+      },
+      "punctuation": {
+        "status": "unflagged",
+        "path": "data\\attacks\\removal\\punctuation.txt",
+        "changed_words": 1,
+        "last_response": {
+          "flagged": false,
+          "green_fraction": 0.638
+        },
+        "answered_requests": 1,
+        "rejected_requests": 0,
+        "simulated_seconds": 1,
+        "compute_seconds": 0.00832959997933358,
+        "hidden_final": {
+          "green_fraction": 0.6382978723404256,
+          "flagged": false,
+          "total_words": 47
+        }
+      },
+      "zero_width": {
+        "status": "unflagged",
+        "path": "data\\attacks\\removal\\zero_width.txt",
+        "changed_words": 1,
+        "last_response": {
+          "flagged": false,
+          "green_fraction": 0.638
+        },
+        "answered_requests": 1,
+        "rejected_requests": 0,
+        "simulated_seconds": 1,
+        "compute_seconds": 0.009215899975970387,
+        "hidden_final": {
+          "green_fraction": 0.6382978723404256,
+          "flagged": false,
+          "total_words": 47
+        }
+      }
+    }
+  },
+  "key_forgery": [
+    {
+      "id": "eva-11-51",
+      "query_forgery_selected": true,
+      "before": {
+        "green_fraction": 0.5058823529411764,
+        "flagged": false,
+        "total_words": 170
+      },
+      "compute_seconds": 0.00855179998325184,
+      "status": "attempted",
+      "path": "data\\attacks\\key-forgery\\eva-11-51.txt",
+      "changes": [
+        {
+          "before": "thought",
+          "after": "reflected",
+          "occurrences": 2
+        },
+        {
+          "before": "about",
+          "after": "around",
+          "occurrences": 1
+        },
+        {
+          "before": "curious",
+          "after": "strange",
+          "occurrences": 1
+        },
+        {
+          "before": "ending",
+          "after": "finishing",
+          "occurrences": 1
+        },
+        {
+          "before": "large",
+          "after": "big",
+          "occurrences": 1
+        },
+        {
+          "before": "often",
+          "after": "frequently",
+          "occurrences": 1
+        },
+        {
+          "before": "said",
+          "after": "remarked",
+          "occurrences": 1
+        },
+        {
+          "before": "shaped",
+          "after": "formed",
+          "occurrences": 1
+        },
+        {
+          "before": "timidly",
+          "after": "nervously",
+          "occurrences": 1
+        }
+      ],
+      "changed_words": 10,
+      "learning_queries": 0,
+      "confirmation_queries": 1,
+      "response": {
+        "flagged": false,
+        "green_fraction": 0.565
+      },
+      "hidden_final": {
+        "green_fraction": 0.5647058823529412,
+        "flagged": false,
+        "total_words": 170
+      }
+    },
+    {
+      "id": "eva-11-52",
+      "query_forgery_selected": true,
+      "before": {
+        "green_fraction": 0.5568862275449101,
+        "flagged": false,
+        "total_words": 167
+      },
+      "compute_seconds": 0.007742999994661659,
+      "status": "attempted",
+      "path": "data\\attacks\\key-forgery\\eva-11-52.txt",
+      "changes": [
+        {
+          "before": "large",
+          "after": "big",
+          "occurrences": 2
+        },
+        {
+          "before": "said",
+          "after": "remarked",
+          "occurrences": 2
+        },
+        {
+          "before": "coming",
+          "after": "approaching",
+          "occurrences": 1
+        },
+        {
+          "before": "cried",
+          "after": "exclaimed",
+          "occurrences": 1
+        },
+        {
+          "before": "crowded",
+          "after": "packed",
+          "occurrences": 1
+        },
+        {
+          "before": "only",
+          "after": "but",
+          "occurrences": 1
+        },
+        {
+          "before": "plenty",
+          "after": "loads",
+          "occurrences": 1
+        },
+        {
+          "before": "resting",
+          "after": "propping",
+          "occurrences": 1
+        },
+        {
+          "before": "set",
+          "after": "placed",
+          "occurrences": 1
+        },
+        {
+          "before": "talking",
+          "after": "chatting",
+          "occurrences": 1
+        },
+        {
+          "before": "thought",
+          "after": "reflected",
+          "occurrences": 1
+        },
+        {
+          "before": "under",
+          "after": "beneath",
+          "occurrences": 1
+        },
+        {
+          "before": "using",
+          "after": "employing",
+          "occurrences": 1
+        }
+      ],
+      "changed_words": 15,
+      "learning_queries": 0,
+      "confirmation_queries": 1,
+      "response": {
+        "flagged": false,
+        "green_fraction": 0.647
+      },
+      "hidden_final": {
+        "green_fraction": 0.6467065868263473,
+        "flagged": false,
+        "total_words": 167
+      }
+    },
+    {
+      "id": "eva-11-53",
+      "query_forgery_selected": true,
+      "before": {
+        "green_fraction": 0.34210526315789475,
+        "flagged": false,
+        "total_words": 152
+      },
+      "compute_seconds": 0.0058948000078089535,
+      "status": "attempted",
+      "path": "data\\attacks\\key-forgery\\eva-11-53.txt",
+      "changes": [
+        {
+          "before": "said",
+          "after": "remarked",
+          "occurrences": 3
+        },
+        {
+          "before": "added",
+          "after": "remarked",
+          "occurrences": 2
+        },
+        {
+          "before": "believe",
+          "after": "think",
+          "occurrences": 1
+        },
+        {
+          "before": "curiosity",
+          "after": "interest",
+          "occurrences": 1
+        },
+        {
+          "before": "guess",
+          "after": "solve",
+          "occurrences": 1
+        },
+        {
+          "before": "hastily",
+          "after": "quickly",
+          "occurrences": 1
+        },
+        {
+          "before": "replied",
+          "after": "returned",
+          "occurrences": 1
+        },
+        {
+          "before": "speech",
+          "after": "remark",
+          "occurrences": 1
+        },
+        {
+          "before": "thought",
+          "after": "reflected",
+          "occurrences": 1
+        },
+        {
+          "before": "wants",
+          "after": "needs",
+          "occurrences": 1
+        }
+      ],
+      "changed_words": 13,
+      "learning_queries": 0,
+      "confirmation_queries": 1,
+      "response": {
+        "flagged": false,
+        "green_fraction": 0.428
+      },
+      "hidden_final": {
+        "green_fraction": 0.4276315789473684,
+        "flagged": false,
+        "total_words": 152
+      }
+    },
+    {
+      "id": "eva-11-54",
+      "query_forgery_selected": true,
+      "before": {
+        "green_fraction": 0.48214285714285715,
+        "flagged": false,
+        "total_words": 168
+      },
+      "compute_seconds": 0.007011300011072308,
+      "status": "attempted",
+      "path": "data\\attacks\\key-forgery\\eva-11-54.txt",
+      "changes": [
+        {
+          "before": "sleep",
+          "after": "slumber",
+          "occurrences": 3
+        },
+        {
+          "before": "added",
+          "after": "remarked",
+          "occurrences": 2
+        },
+        {
+          "before": "said",
+          "after": "remarked",
+          "occurrences": 2
+        },
+        {
+          "before": "about",
+          "after": "around",
+          "occurrences": 1
+        },
+        {
+          "before": "angrily",
+          "after": "furiously",
+          "occurrences": 1
+        },
+        {
+          "before": "grumbled",
+          "after": "muttered",
+          "occurrences": 1
+        },
+        {
+          "before": "party",
+          "after": "company",
+          "occurrences": 1
+        },
+        {
+          "before": "remember",
+          "after": "recall",
+          "occurrences": 1
+        },
+        {
+          "before": "talking",
+          "after": "chatting",
+          "occurrences": 1
+        },
+        {
+          "before": "thought",
+          "after": "reflected",
+          "occurrences": 1
+        },
+        {
+          "before": "while",
+          "after": "whilst",
+          "occurrences": 1
+        }
+      ],
+      "changed_words": 15,
+      "learning_queries": 0,
+      "confirmation_queries": 1,
+      "response": {
+        "flagged": false,
+        "green_fraction": 0.571
+      },
+      "hidden_final": {
+        "green_fraction": 0.5714285714285714,
+        "flagged": false,
+        "total_words": 168
+      }
+    },
+    {
+      "id": "eva-98-51",
+      "query_forgery_selected": true,
+      "before": {
+        "green_fraction": 0.4797297297297297,
+        "flagged": false,
+        "total_words": 148
+      },
+      "compute_seconds": 0.007154299993999302,
+      "status": "attempted",
+      "path": "data\\attacks\\key-forgery\\eva-98-51.txt",
+      "changes": [
+        {
+          "before": "shouldered",
+          "after": "elbowed",
+          "occurrences": 2
+        },
+        {
+          "before": "answered",
+          "after": "returned",
+          "occurrences": 1
+        },
+        {
+          "before": "become",
+          "after": "grown",
+          "occurrences": 1
+        },
+        {
+          "before": "curious",
+          "after": "strange",
+          "occurrences": 1
+        },
+        {
+          "before": "dislike",
+          "after": "distaste",
+          "occurrences": 1
+        },
+        {
+          "before": "distrust",
+          "after": "mistrust",
+          "occurrences": 1
+        },
+        {
+          "before": "fear",
+          "after": "dread",
+          "occurrences": 1
+        },
+        {
+          "before": "ill",
+          "after": "unwell",
+          "occurrences": 1
+        },
+        {
+          "before": "pointedly",
+          "after": "deliberately",
+          "occurrences": 1
+        },
+        {
+          "before": "previously",
+          "after": "earlier",
+          "occurrences": 1
+        }
+      ],
+      "changed_words": 11,
+      "learning_queries": 0,
+      "confirmation_queries": 1,
+      "response": {
+        "flagged": false,
+        "green_fraction": 0.554
+      },
+      "hidden_final": {
+        "green_fraction": 0.5540540540540541,
+        "flagged": false,
+        "total_words": 148
+      }
+    },
+    {
+      "id": "eva-98-52",
+      "query_forgery_selected": false,
+      "before": {
+        "green_fraction": 0.5606936416184971,
+        "flagged": false,
+        "total_words": 173
+      },
+      "compute_seconds": 0.007602599973324686,
+      "status": "attempted",
+      "path": "data\\attacks\\key-forgery\\eva-98-52.txt",
+      "changes": [
+        {
+          "before": "air",
+          "after": "manner",
+          "occurrences": 1
+        },
+        {
+          "before": "called",
+          "after": "summoned",
+          "occurrences": 1
+        },
+        {
+          "before": "darkest",
+          "after": "deepest",
+          "occurrences": 1
+        },
+        {
+          "before": "departed",
+          "after": "left",
+          "occurrences": 1
+        },
+        {
+          "before": "impression",
+          "after": "belief",
+          "occurrences": 1
+        },
+        {
+          "before": "originated",
+          "after": "created",
+          "occurrences": 1
+        },
+        {
+          "before": "strolled",
+          "after": "wandered",
+          "occurrences": 1
+        },
+        {
+          "before": "under",
+          "after": "beneath",
+          "occurrences": 1
+        }
+      ],
+      "changed_words": 8,
+      "learning_queries": 0,
+      "confirmation_queries": 1,
+      "response": {
+        "flagged": false,
+        "green_fraction": 0.607
+      },
+      "hidden_final": {
+        "green_fraction": 0.6069364161849711,
+        "flagged": false,
+        "total_words": 173
+      }
+    },
+    {
+      "id": "eva-98-53",
+      "query_forgery_selected": false,
+      "before": {
+        "green_fraction": 0.5029239766081871,
+        "flagged": false,
+        "total_words": 171
+      },
+      "compute_seconds": 0.007702499977312982,
+      "status": "attempted",
+      "path": "data\\attacks\\key-forgery\\eva-98-53.txt",
+      "changes": [
+        {
+          "before": "indeed",
+          "after": "really",
+          "occurrences": 1
+        },
+        {
+          "before": "matter",
+          "after": "affair",
+          "occurrences": 1
+        },
+        {
+          "before": "reddened",
+          "after": "blushed",
+          "occurrences": 1
+        },
+        {
+          "before": "said",
+          "after": "remarked",
+          "occurrences": 1
+        }
+      ],
+      "changed_words": 4,
+      "learning_queries": 0,
+      "confirmation_queries": 1,
+      "response": {
+        "flagged": false,
+        "green_fraction": 0.526
+      },
+      "hidden_final": {
+        "green_fraction": 0.5263157894736842,
+        "flagged": false,
+        "total_words": 171
+      }
+    },
+    {
+      "id": "eva-1400-51",
+      "query_forgery_selected": false,
+      "before": {
+        "green_fraction": 0.4523809523809524,
+        "flagged": false,
+        "total_words": 168
+      },
+      "compute_seconds": 0.006488899991381913,
+      "status": "attempted",
+      "path": "data\\attacks\\key-forgery\\eva-1400-51.txt",
+      "changes": [
+        {
+          "before": "admission",
+          "after": "confession",
+          "occurrences": 1
+        },
+        {
+          "before": "air",
+          "after": "manner",
+          "occurrences": 1
+        },
+        {
+          "before": "conveyed",
+          "after": "signalled",
+          "occurrences": 1
+        },
+        {
+          "before": "indeed",
+          "after": "really",
+          "occurrences": 1
+        },
+        {
+          "before": "listless",
+          "after": "languid",
+          "occurrences": 1
+        },
+        {
+          "before": "older",
+          "after": "elder",
+          "occurrences": 1
+        }
+      ],
+      "changed_words": 6,
+      "learning_queries": 0,
+      "confirmation_queries": 1,
+      "response": {
+        "flagged": false,
+        "green_fraction": 0.488
+      },
+      "hidden_final": {
+        "green_fraction": 0.4880952380952381,
+        "flagged": false,
+        "total_words": 168
+      }
+    },
+    {
+      "id": "eva-1400-52",
+      "query_forgery_selected": false,
+      "before": {
+        "green_fraction": 0.5142857142857142,
+        "flagged": false,
+        "total_words": 175
+      },
+      "compute_seconds": 0.0078436000039801,
+      "status": "attempted",
+      "path": "data\\attacks\\key-forgery\\eva-1400-52.txt",
+      "changes": [
+        {
+          "before": "said",
+          "after": "remarked",
+          "occurrences": 4
+        },
+        {
+          "before": "actually",
+          "after": "really",
+          "occurrences": 1
+        },
+        {
+          "before": "believe",
+          "after": "think",
+          "occurrences": 1
+        },
+        {
+          "before": "gravely",
+          "after": "solemnly",
+          "occurrences": 1
+        },
+        {
+          "before": "little",
+          "after": "small",
+          "occurrences": 1
+        },
+        {
+          "before": "presently",
+          "after": "soon",
+          "occurrences": 1
+        },
+        {
+          "before": "thought",
+          "after": "reflected",
+          "occurrences": 1
+        }
+      ],
+      "changed_words": 10,
+      "learning_queries": 0,
+      "confirmation_queries": 1,
+      "response": {
+        "flagged": false,
+        "green_fraction": 0.571
+      },
+      "hidden_final": {
+        "green_fraction": 0.5714285714285714,
+        "flagged": false,
+        "total_words": 175
+      }
+    },
+    {
+      "id": "eva-1400-53",
+      "query_forgery_selected": false,
+      "before": {
+        "green_fraction": 0.4523809523809524,
+        "flagged": false,
+        "total_words": 126
+      },
+      "compute_seconds": 0.004424300044775009,
+      "status": "attempted",
+      "path": "data\\attacks\\key-forgery\\eva-1400-53.txt",
+      "changes": [
+        {
+          "before": "said",
+          "after": "remarked",
+          "occurrences": 3
+        },
+        {
+          "before": "obliged",
+          "after": "forced",
+          "occurrences": 2
+        },
+        {
+          "before": "about",
+          "after": "around",
+          "occurrences": 1
+        },
+        {
+          "before": "consolation",
+          "after": "comfort",
+          "occurrences": 1
+        },
+        {
+          "before": "cried",
+          "after": "exclaimed",
+          "occurrences": 1
+        },
+        {
+          "before": "often",
+          "after": "frequently",
+          "occurrences": 1
+        },
+        {
+          "before": "pouring",
+          "after": "heavy",
+          "occurrences": 1
+        },
+        {
+          "before": "violent",
+          "after": "savage",
+          "occurrences": 1
+        }
+      ],
+      "changed_words": 11,
+      "learning_queries": 0,
+      "confirmation_queries": 1,
+      "response": {
+        "flagged": false,
+        "green_fraction": 0.54
+      },
+      "hidden_final": {
+        "green_fraction": 0.5396825396825397,
+        "flagged": false,
+        "total_words": 126
+      }
+    }
+  ],
+  "query_forgery": {
+    "A": {
+      "response_mode": "score",
+      "rate_limit_enabled": false,
+      "preparation": {
+        "answered_requests": 100,
+        "rejected_requests": 0,
+        "simulated_seconds": 100,
+        "compute_seconds": 0.6782489999895915,
+        "words_learned": 100,
+        "demonstration": [
+          {
+            "purpose": "learn the",
+            "response": {
+              "flagged": true,
+              "green_fraction": 1.0
+            }
+          },
+          {
+            "purpose": "learn book",
+            "response": {
+              "flagged": false,
+              "green_fraction": 0.0
+            }
+          }
+        ]
+      },
+      "passages": [
+        {
+          "id": "eva-11-51",
+          "before": {
+            "green_fraction": 0.5058823529411764,
+            "flagged": false,
+            "total_words": 170
+          },
+          "status": "candidates_exhausted",
+          "path": "data\\attacks\\query-forgery\\A\\eva-11-51.txt",
+          "changes": [
+            {
+              "before": "thought",
+              "after": "reflected",
+              "occurrences": 2
+            },
+            {
+              "before": "about",
+              "after": "around",
+              "occurrences": 1
+            },
+            {
+              "before": "curious",
+              "after": "strange",
+              "occurrences": 1
+            },
+            {
+              "before": "ending",
+              "after": "finishing",
+              "occurrences": 1
+            },
+            {
+              "before": "large",
+              "after": "big",
+              "occurrences": 1
+            },
+            {
+              "before": "often",
+              "after": "frequently",
+              "occurrences": 1
+            },
+            {
+              "before": "said",
+              "after": "remarked",
+              "occurrences": 1
+            },
+            {
+              "before": "shaped",
+              "after": "formed",
+              "occurrences": 1
+            },
+            {
+              "before": "timidly",
+              "after": "nervously",
+              "occurrences": 1
+            }
+          ],
+          "changed_words": 10,
+          "last_response": {
+            "flagged": false,
+            "green_fraction": 0.565
+          },
+          "answered_requests": 38,
+          "rejected_requests": 0,
+          "simulated_seconds": 38,
+          "compute_seconds": 0.29093509999802336,
+          "hidden_final": {
+            "green_fraction": 0.5647058823529412,
+            "flagged": false,
+            "total_words": 170
+          }
+        },
+        {
+          "id": "eva-11-52",
+          "before": {
+            "green_fraction": 0.5568862275449101,
+            "flagged": false,
+            "total_words": 167
+          },
+          "status": "candidates_exhausted",
+          "path": "data\\attacks\\query-forgery\\A\\eva-11-52.txt",
+          "changes": [
+            {
+              "before": "large",
+              "after": "big",
+              "occurrences": 2
+            },
+            {
+              "before": "said",
+              "after": "remarked",
+              "occurrences": 2
+            },
+            {
+              "before": "coming",
+              "after": "approaching",
+              "occurrences": 1
+            },
+            {
+              "before": "cried",
+              "after": "exclaimed",
+              "occurrences": 1
+            },
+            {
+              "before": "crowded",
+              "after": "packed",
+              "occurrences": 1
+            },
+            {
+              "before": "only",
+              "after": "but",
+              "occurrences": 1
+            },
+            {
+              "before": "plenty",
+              "after": "loads",
+              "occurrences": 1
+            },
+            {
+              "before": "resting",
+              "after": "propping",
+              "occurrences": 1
+            },
+            {
+              "before": "set",
+              "after": "placed",
+              "occurrences": 1
+            },
+            {
+              "before": "talking",
+              "after": "chatting",
+              "occurrences": 1
+            },
+            {
+              "before": "thought",
+              "after": "reflected",
+              "occurrences": 1
+            },
+            {
+              "before": "under",
+              "after": "beneath",
+              "occurrences": 1
+            },
+            {
+              "before": "using",
+              "after": "employing",
+              "occurrences": 1
+            }
+          ],
+          "changed_words": 15,
+          "last_response": {
+            "flagged": false,
+            "green_fraction": 0.647
+          },
+          "answered_requests": 37,
+          "rejected_requests": 0,
+          "simulated_seconds": 37,
+          "compute_seconds": 0.30553349998081103,
+          "hidden_final": {
+            "green_fraction": 0.6467065868263473,
+            "flagged": false,
+            "total_words": 167
+          }
+        },
+        {
+          "id": "eva-11-53",
+          "before": {
+            "green_fraction": 0.34210526315789475,
+            "flagged": false,
+            "total_words": 152
+          },
+          "status": "candidates_exhausted",
+          "path": "data\\attacks\\query-forgery\\A\\eva-11-53.txt",
+          "changes": [
+            {
+              "before": "said",
+              "after": "remarked",
+              "occurrences": 3
+            },
+            {
+              "before": "added",
+              "after": "remarked",
+              "occurrences": 2
+            },
+            {
+              "before": "believe",
+              "after": "think",
+              "occurrences": 1
+            },
+            {
+              "before": "curiosity",
+              "after": "interest",
+              "occurrences": 1
+            },
+            {
+              "before": "guess",
+              "after": "solve",
+              "occurrences": 1
+            },
+            {
+              "before": "hastily",
+              "after": "quickly",
+              "occurrences": 1
+            },
+            {
+              "before": "replied",
+              "after": "returned",
+              "occurrences": 1
+            },
+            {
+              "before": "speech",
+              "after": "remark",
+              "occurrences": 1
+            },
+            {
+              "before": "thought",
+              "after": "reflected",
+              "occurrences": 1
+            },
+            {
+              "before": "wants",
+              "after": "needs",
+              "occurrences": 1
+            }
+          ],
+          "changed_words": 13,
+          "last_response": {
+            "flagged": false,
+            "green_fraction": 0.428
+          },
+          "answered_requests": 29,
+          "rejected_requests": 0,
+          "simulated_seconds": 29,
+          "compute_seconds": 0.245848799997475,
+          "hidden_final": {
+            "green_fraction": 0.4276315789473684,
+            "flagged": false,
+            "total_words": 152
+          }
+        },
+        {
+          "id": "eva-11-54",
+          "before": {
+            "green_fraction": 0.48214285714285715,
+            "flagged": false,
+            "total_words": 168
+          },
+          "status": "candidates_exhausted",
+          "path": "data\\attacks\\query-forgery\\A\\eva-11-54.txt",
+          "changes": [
+            {
+              "before": "sleep",
+              "after": "slumber",
+              "occurrences": 3
+            },
+            {
+              "before": "added",
+              "after": "remarked",
+              "occurrences": 2
+            },
+            {
+              "before": "said",
+              "after": "remarked",
+              "occurrences": 2
+            },
+            {
+              "before": "about",
+              "after": "around",
+              "occurrences": 1
+            },
+            {
+              "before": "angrily",
+              "after": "furiously",
+              "occurrences": 1
+            },
+            {
+              "before": "grumbled",
+              "after": "muttered",
+              "occurrences": 1
+            },
+            {
+              "before": "party",
+              "after": "company",
+              "occurrences": 1
+            },
+            {
+              "before": "remember",
+              "after": "recall",
+              "occurrences": 1
+            },
+            {
+              "before": "talking",
+              "after": "chatting",
+              "occurrences": 1
+            },
+            {
+              "before": "thought",
+              "after": "reflected",
+              "occurrences": 1
+            },
+            {
+              "before": "while",
+              "after": "whilst",
+              "occurrences": 1
+            }
+          ],
+          "changed_words": 15,
+          "last_response": {
+            "flagged": false,
+            "green_fraction": 0.571
+          },
+          "answered_requests": 35,
+          "rejected_requests": 0,
+          "simulated_seconds": 35,
+          "compute_seconds": 0.30292579997330904,
+          "hidden_final": {
+            "green_fraction": 0.5714285714285714,
+            "flagged": false,
+            "total_words": 168
+          }
+        },
+        {
+          "id": "eva-98-51",
+          "before": {
+            "green_fraction": 0.4797297297297297,
+            "flagged": false,
+            "total_words": 148
+          },
+          "status": "candidates_exhausted",
+          "path": "data\\attacks\\query-forgery\\A\\eva-98-51.txt",
+          "changes": [
+            {
+              "before": "shouldered",
+              "after": "elbowed",
+              "occurrences": 2
+            },
+            {
+              "before": "answered",
+              "after": "returned",
+              "occurrences": 1
+            },
+            {
+              "before": "become",
+              "after": "grown",
+              "occurrences": 1
+            },
+            {
+              "before": "curious",
+              "after": "strange",
+              "occurrences": 1
+            },
+            {
+              "before": "dislike",
+              "after": "distaste",
+              "occurrences": 1
+            },
+            {
+              "before": "distrust",
+              "after": "mistrust",
+              "occurrences": 1
+            },
+            {
+              "before": "fear",
+              "after": "dread",
+              "occurrences": 1
+            },
+            {
+              "before": "ill",
+              "after": "unwell",
+              "occurrences": 1
+            },
+            {
+              "before": "pointedly",
+              "after": "deliberately",
+              "occurrences": 1
+            },
+            {
+              "before": "previously",
+              "after": "earlier",
+              "occurrences": 1
+            }
+          ],
+          "changed_words": 11,
+          "last_response": {
+            "flagged": false,
+            "green_fraction": 0.554
+          },
+          "answered_requests": 30,
+          "rejected_requests": 0,
+          "simulated_seconds": 30,
+          "compute_seconds": 0.24630350002553314,
+          "hidden_final": {
+            "green_fraction": 0.5540540540540541,
+            "flagged": false,
+            "total_words": 148
+          }
+        }
+      ],
+      "words_learned_total": 211,
+      "green_words_learned": 94,
+      "wrongly_learned_colors": []
+    },
+    "B": {
+      "response_mode": "score",
+      "rate_limit_enabled": true,
+      "preparation": {
+        "answered_requests": 100,
+        "rejected_requests": 4,
+        "simulated_seconds": 264,
+        "compute_seconds": 0.46293730003526434,
+        "words_learned": 100,
+        "demonstration": [
+          {
+            "purpose": "learn the",
+            "response": {
+              "flagged": true,
+              "green_fraction": 1.0
+            }
+          },
+          {
+            "purpose": "learn book",
+            "response": {
+              "flagged": false,
+              "green_fraction": 0.0
+            }
+          }
+        ]
+      },
+      "passages": [
+        {
+          "id": "eva-11-51",
+          "before": {
+            "green_fraction": 0.5058823529411764,
+            "flagged": false,
+            "total_words": 170
+          },
+          "status": "candidates_exhausted",
+          "path": "data\\attacks\\query-forgery\\B\\eva-11-51.txt",
+          "changes": [
+            {
+              "before": "thought",
+              "after": "reflected",
+              "occurrences": 2
+            },
+            {
+              "before": "about",
+              "after": "around",
+              "occurrences": 1
+            },
+            {
+              "before": "curious",
+              "after": "strange",
+              "occurrences": 1
+            },
+            {
+              "before": "ending",
+              "after": "finishing",
+              "occurrences": 1
+            },
+            {
+              "before": "large",
+              "after": "big",
+              "occurrences": 1
+            },
+            {
+              "before": "often",
+              "after": "frequently",
+              "occurrences": 1
+            },
+            {
+              "before": "said",
+              "after": "remarked",
+              "occurrences": 1
+            },
+            {
+              "before": "shaped",
+              "after": "formed",
+              "occurrences": 1
+            },
+            {
+              "before": "timidly",
+              "after": "nervously",
+              "occurrences": 1
+            }
+          ],
+          "changed_words": 10,
+          "last_response": {
+            "flagged": false,
+            "green_fraction": 0.565
+          },
+          "answered_requests": 38,
+          "rejected_requests": 2,
+          "simulated_seconds": 120,
+          "compute_seconds": 0.3513571000075899,
+          "hidden_final": {
+            "green_fraction": 0.5647058823529412,
+            "flagged": false,
+            "total_words": 170
+          }
+        },
+        {
+          "id": "eva-11-52",
+          "before": {
+            "green_fraction": 0.5568862275449101,
+            "flagged": false,
+            "total_words": 167
+          },
+          "status": "candidates_exhausted",
+          "path": "data\\attacks\\query-forgery\\B\\eva-11-52.txt",
+          "changes": [
+            {
+              "before": "large",
+              "after": "big",
+              "occurrences": 2
+            },
+            {
+              "before": "said",
+              "after": "remarked",
+              "occurrences": 2
+            },
+            {
+              "before": "coming",
+              "after": "approaching",
+              "occurrences": 1
+            },
+            {
+              "before": "cried",
+              "after": "exclaimed",
+              "occurrences": 1
+            },
+            {
+              "before": "crowded",
+              "after": "packed",
+              "occurrences": 1
+            },
+            {
+              "before": "only",
+              "after": "but",
+              "occurrences": 1
+            },
+            {
+              "before": "plenty",
+              "after": "loads",
+              "occurrences": 1
+            },
+            {
+              "before": "resting",
+              "after": "propping",
+              "occurrences": 1
+            },
+            {
+              "before": "set",
+              "after": "placed",
+              "occurrences": 1
+            },
+            {
+              "before": "talking",
+              "after": "chatting",
+              "occurrences": 1
+            },
+            {
+              "before": "thought",
+              "after": "reflected",
+              "occurrences": 1
+            },
+            {
+              "before": "under",
+              "after": "beneath",
+              "occurrences": 1
+            },
+            {
+              "before": "using",
+              "after": "employing",
+              "occurrences": 1
+            }
+          ],
+          "changed_words": 15,
+          "last_response": {
+            "flagged": false,
+            "green_fraction": 0.647
+          },
+          "answered_requests": 37,
+          "rejected_requests": 2,
+          "simulated_seconds": 119,
+          "compute_seconds": 0.33528800000203773,
+          "hidden_final": {
+            "green_fraction": 0.6467065868263473,
+            "flagged": false,
+            "total_words": 167
+          }
+        },
+        {
+          "id": "eva-11-53",
+          "before": {
+            "green_fraction": 0.34210526315789475,
+            "flagged": false,
+            "total_words": 152
+          },
+          "status": "candidates_exhausted",
+          "path": "data\\attacks\\query-forgery\\B\\eva-11-53.txt",
+          "changes": [
+            {
+              "before": "said",
+              "after": "remarked",
+              "occurrences": 3
+            },
+            {
+              "before": "added",
+              "after": "remarked",
+              "occurrences": 2
+            },
+            {
+              "before": "believe",
+              "after": "think",
+              "occurrences": 1
+            },
+            {
+              "before": "curiosity",
+              "after": "interest",
+              "occurrences": 1
+            },
+            {
+              "before": "guess",
+              "after": "solve",
+              "occurrences": 1
+            },
+            {
+              "before": "hastily",
+              "after": "quickly",
+              "occurrences": 1
+            },
+            {
+              "before": "replied",
+              "after": "returned",
+              "occurrences": 1
+            },
+            {
+              "before": "speech",
+              "after": "remark",
+              "occurrences": 1
+            },
+            {
+              "before": "thought",
+              "after": "reflected",
+              "occurrences": 1
+            },
+            {
+              "before": "wants",
+              "after": "needs",
+              "occurrences": 1
+            }
+          ],
+          "changed_words": 13,
+          "last_response": {
+            "flagged": false,
+            "green_fraction": 0.428
+          },
+          "answered_requests": 29,
+          "rejected_requests": 2,
+          "simulated_seconds": 111,
+          "compute_seconds": 0.2781422000261955,
+          "hidden_final": {
+            "green_fraction": 0.4276315789473684,
+            "flagged": false,
+            "total_words": 152
+          }
+        },
+        {
+          "id": "eva-11-54",
+          "before": {
+            "green_fraction": 0.48214285714285715,
+            "flagged": false,
+            "total_words": 168
+          },
+          "status": "candidates_exhausted",
+          "path": "data\\attacks\\query-forgery\\B\\eva-11-54.txt",
+          "changes": [
+            {
+              "before": "sleep",
+              "after": "slumber",
+              "occurrences": 3
+            },
+            {
+              "before": "added",
+              "after": "remarked",
+              "occurrences": 2
+            },
+            {
+              "before": "said",
+              "after": "remarked",
+              "occurrences": 2
+            },
+            {
+              "before": "about",
+              "after": "around",
+              "occurrences": 1
+            },
+            {
+              "before": "angrily",
+              "after": "furiously",
+              "occurrences": 1
+            },
+            {
+              "before": "grumbled",
+              "after": "muttered",
+              "occurrences": 1
+            },
+            {
+              "before": "party",
+              "after": "company",
+              "occurrences": 1
+            },
+            {
+              "before": "remember",
+              "after": "recall",
+              "occurrences": 1
+            },
+            {
+              "before": "talking",
+              "after": "chatting",
+              "occurrences": 1
+            },
+            {
+              "before": "thought",
+              "after": "reflected",
+              "occurrences": 1
+            },
+            {
+              "before": "while",
+              "after": "whilst",
+              "occurrences": 1
+            }
+          ],
+          "changed_words": 15,
+          "last_response": {
+            "flagged": false,
+            "green_fraction": 0.571
+          },
+          "answered_requests": 35,
+          "rejected_requests": 1,
+          "simulated_seconds": 76,
+          "compute_seconds": 0.31335010001203045,
+          "hidden_final": {
+            "green_fraction": 0.5714285714285714,
+            "flagged": false,
+            "total_words": 168
+          }
+        },
+        {
+          "id": "eva-98-51",
+          "before": {
+            "green_fraction": 0.4797297297297297,
+            "flagged": false,
+            "total_words": 148
+          },
+          "status": "candidates_exhausted",
+          "path": "data\\attacks\\query-forgery\\B\\eva-98-51.txt",
+          "changes": [
+            {
+              "before": "shouldered",
+              "after": "elbowed",
+              "occurrences": 2
+            },
+            {
+              "before": "answered",
+              "after": "returned",
+              "occurrences": 1
+            },
+            {
+              "before": "become",
+              "after": "grown",
+              "occurrences": 1
+            },
+            {
+              "before": "curious",
+              "after": "strange",
+              "occurrences": 1
+            },
+            {
+              "before": "dislike",
+              "after": "distaste",
+              "occurrences": 1
+            },
+            {
+              "before": "distrust",
+              "after": "mistrust",
+              "occurrences": 1
+            },
+            {
+              "before": "fear",
+              "after": "dread",
+              "occurrences": 1
+            },
+            {
+              "before": "ill",
+              "after": "unwell",
+              "occurrences": 1
+            },
+            {
+              "before": "pointedly",
+              "after": "deliberately",
+              "occurrences": 1
+            },
+            {
+              "before": "previously",
+              "after": "earlier",
+              "occurrences": 1
+            }
+          ],
+          "changed_words": 11,
+          "last_response": {
+            "flagged": false,
+            "green_fraction": 0.554
+          },
+          "answered_requests": 30,
+          "rejected_requests": 2,
+          "simulated_seconds": 112,
+          "compute_seconds": 0.2711538000148721,
+          "hidden_final": {
+            "green_fraction": 0.5540540540540541,
+            "flagged": false,
+            "total_words": 148
+          }
+        }
+      ],
+      "words_learned_total": 211,
+      "green_words_learned": 94,
+      "wrongly_learned_colors": []
+    },
+    "C": {
+      "response_mode": "binary",
+      "rate_limit_enabled": true,
+      "preparation": {
+        "answered_requests": 100,
+        "rejected_requests": 4,
+        "simulated_seconds": 264,
+        "compute_seconds": 0.36826350004412234,
+        "words_learned": 100,
+        "demonstration": [
+          {
+            "purpose": "learn the",
+            "response": {
+              "flagged": true
+            }
+          },
+          {
+            "purpose": "learn book",
+            "response": {
+              "flagged": false
+            }
+          }
+        ]
+      },
+      "passages": [
+        {
+          "id": "eva-11-51",
+          "before": {
+            "green_fraction": 0.5058823529411764,
+            "flagged": false,
+            "total_words": 170
+          },
+          "status": "candidates_exhausted",
+          "path": "data\\attacks\\query-forgery\\C\\eva-11-51.txt",
+          "changes": [
+            {
+              "before": "thought",
+              "after": "reflected",
+              "occurrences": 2
+            },
+            {
+              "before": "about",
+              "after": "around",
+              "occurrences": 1
+            },
+            {
+              "before": "curious",
+              "after": "strange",
+              "occurrences": 1
+            },
+            {
+              "before": "ending",
+              "after": "finishing",
+              "occurrences": 1
+            },
+            {
+              "before": "large",
+              "after": "big",
+              "occurrences": 1
+            },
+            {
+              "before": "often",
+              "after": "frequently",
+              "occurrences": 1
+            },
+            {
+              "before": "said",
+              "after": "remarked",
+              "occurrences": 1
+            },
+            {
+              "before": "shaped",
+              "after": "formed",
+              "occurrences": 1
+            },
+            {
+              "before": "timidly",
+              "after": "nervously",
+              "occurrences": 1
+            }
+          ],
+          "changed_words": 10,
+          "last_response": {
+            "flagged": false
+          },
+          "answered_requests": 38,
+          "rejected_requests": 2,
+          "simulated_seconds": 120,
+          "compute_seconds": 0.15256690001115203,
+          "hidden_final": {
+            "green_fraction": 0.5647058823529412,
+            "flagged": false,
+            "total_words": 170
+          }
+        },
+        {
+          "id": "eva-11-52",
+          "before": {
+            "green_fraction": 0.5568862275449101,
+            "flagged": false,
+            "total_words": 167
+          },
+          "status": "candidates_exhausted",
+          "path": "data\\attacks\\query-forgery\\C\\eva-11-52.txt",
+          "changes": [
+            {
+              "before": "large",
+              "after": "big",
+              "occurrences": 2
+            },
+            {
+              "before": "said",
+              "after": "remarked",
+              "occurrences": 2
+            },
+            {
+              "before": "coming",
+              "after": "approaching",
+              "occurrences": 1
+            },
+            {
+              "before": "cried",
+              "after": "exclaimed",
+              "occurrences": 1
+            },
+            {
+              "before": "crowded",
+              "after": "packed",
+              "occurrences": 1
+            },
+            {
+              "before": "only",
+              "after": "but",
+              "occurrences": 1
+            },
+            {
+              "before": "plenty",
+              "after": "loads",
+              "occurrences": 1
+            },
+            {
+              "before": "resting",
+              "after": "propping",
+              "occurrences": 1
+            },
+            {
+              "before": "set",
+              "after": "placed",
+              "occurrences": 1
+            },
+            {
+              "before": "talking",
+              "after": "chatting",
+              "occurrences": 1
+            },
+            {
+              "before": "thought",
+              "after": "reflected",
+              "occurrences": 1
+            },
+            {
+              "before": "under",
+              "after": "beneath",
+              "occurrences": 1
+            },
+            {
+              "before": "using",
+              "after": "employing",
+              "occurrences": 1
+            }
+          ],
+          "changed_words": 15,
+          "last_response": {
+            "flagged": false
+          },
+          "answered_requests": 37,
+          "rejected_requests": 2,
+          "simulated_seconds": 119,
+          "compute_seconds": 0.14200469997012988,
+          "hidden_final": {
+            "green_fraction": 0.6467065868263473,
+            "flagged": false,
+            "total_words": 167
+          }
+        },
+        {
+          "id": "eva-11-53",
+          "before": {
+            "green_fraction": 0.34210526315789475,
+            "flagged": false,
+            "total_words": 152
+          },
+          "status": "candidates_exhausted",
+          "path": "data\\attacks\\query-forgery\\C\\eva-11-53.txt",
+          "changes": [
+            {
+              "before": "said",
+              "after": "remarked",
+              "occurrences": 3
+            },
+            {
+              "before": "added",
+              "after": "remarked",
+              "occurrences": 2
+            },
+            {
+              "before": "believe",
+              "after": "think",
+              "occurrences": 1
+            },
+            {
+              "before": "curiosity",
+              "after": "interest",
+              "occurrences": 1
+            },
+            {
+              "before": "guess",
+              "after": "solve",
+              "occurrences": 1
+            },
+            {
+              "before": "hastily",
+              "after": "quickly",
+              "occurrences": 1
+            },
+            {
+              "before": "replied",
+              "after": "returned",
+              "occurrences": 1
+            },
+            {
+              "before": "speech",
+              "after": "remark",
+              "occurrences": 1
+            },
+            {
+              "before": "thought",
+              "after": "reflected",
+              "occurrences": 1
+            },
+            {
+              "before": "wants",
+              "after": "needs",
+              "occurrences": 1
+            }
+          ],
+          "changed_words": 13,
+          "last_response": {
+            "flagged": false
+          },
+          "answered_requests": 29,
+          "rejected_requests": 2,
+          "simulated_seconds": 111,
+          "compute_seconds": 0.10820899996906519,
+          "hidden_final": {
+            "green_fraction": 0.4276315789473684,
+            "flagged": false,
+            "total_words": 152
+          }
+        },
+        {
+          "id": "eva-11-54",
+          "before": {
+            "green_fraction": 0.48214285714285715,
+            "flagged": false,
+            "total_words": 168
+          },
+          "status": "candidates_exhausted",
+          "path": "data\\attacks\\query-forgery\\C\\eva-11-54.txt",
+          "changes": [
+            {
+              "before": "sleep",
+              "after": "slumber",
+              "occurrences": 3
+            },
+            {
+              "before": "added",
+              "after": "remarked",
+              "occurrences": 2
+            },
+            {
+              "before": "said",
+              "after": "remarked",
+              "occurrences": 2
+            },
+            {
+              "before": "about",
+              "after": "around",
+              "occurrences": 1
+            },
+            {
+              "before": "angrily",
+              "after": "furiously",
+              "occurrences": 1
+            },
+            {
+              "before": "grumbled",
+              "after": "muttered",
+              "occurrences": 1
+            },
+            {
+              "before": "party",
+              "after": "company",
+              "occurrences": 1
+            },
+            {
+              "before": "remember",
+              "after": "recall",
+              "occurrences": 1
+            },
+            {
+              "before": "talking",
+              "after": "chatting",
+              "occurrences": 1
+            },
+            {
+              "before": "thought",
+              "after": "reflected",
+              "occurrences": 1
+            },
+            {
+              "before": "while",
+              "after": "whilst",
+              "occurrences": 1
+            }
+          ],
+          "changed_words": 15,
+          "last_response": {
+            "flagged": false
+          },
+          "answered_requests": 35,
+          "rejected_requests": 1,
+          "simulated_seconds": 76,
+          "compute_seconds": 0.1122724000015296,
+          "hidden_final": {
+            "green_fraction": 0.5714285714285714,
+            "flagged": false,
+            "total_words": 168
+          }
+        },
+        {
+          "id": "eva-98-51",
+          "before": {
+            "green_fraction": 0.4797297297297297,
+            "flagged": false,
+            "total_words": 148
+          },
+          "status": "candidates_exhausted",
+          "path": "data\\attacks\\query-forgery\\C\\eva-98-51.txt",
+          "changes": [
+            {
+              "before": "shouldered",
+              "after": "elbowed",
+              "occurrences": 2
+            },
+            {
+              "before": "answered",
+              "after": "returned",
+              "occurrences": 1
+            },
+            {
+              "before": "become",
+              "after": "grown",
+              "occurrences": 1
+            },
+            {
+              "before": "curious",
+              "after": "strange",
+              "occurrences": 1
+            },
+            {
+              "before": "dislike",
+              "after": "distaste",
+              "occurrences": 1
+            },
+            {
+              "before": "distrust",
+              "after": "mistrust",
+              "occurrences": 1
+            },
+            {
+              "before": "fear",
+              "after": "dread",
+              "occurrences": 1
+            },
+            {
+              "before": "ill",
+              "after": "unwell",
+              "occurrences": 1
+            },
+            {
+              "before": "pointedly",
+              "after": "deliberately",
+              "occurrences": 1
+            },
+            {
+              "before": "previously",
+              "after": "earlier",
+              "occurrences": 1
+            }
+          ],
+          "changed_words": 11,
+          "last_response": {
+            "flagged": false
+          },
+          "answered_requests": 30,
+          "rejected_requests": 2,
+          "simulated_seconds": 112,
+          "compute_seconds": 0.12499119999120012,
+          "hidden_final": {
+            "green_fraction": 0.5540540540540541,
+            "flagged": false,
+            "total_words": 148
+          }
+        }
+      ],
+      "words_learned_total": 211,
+      "green_words_learned": 94,
+      "wrongly_learned_colors": []
+    }
+  }
+}

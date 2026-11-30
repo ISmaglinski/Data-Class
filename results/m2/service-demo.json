@@ -1,0 +1,107 @@
+{
+  "invalid_credential": {
+    "error": "invalid credential"
+  },
+  "submitter_reads_log": {
+    "error": "action not permitted"
+  },
+  "auditor_detect": {
+    "flagged": false,
+    "green_fraction": 0.506
+  },
+  "auditor_reads_log_entries": 4,
+  "rate_limit_separate_processes": [
+    {
+      "flagged": false,
+      "green_fraction": 0.506
+    },
+    {
+      "flagged": false,
+      "green_fraction": 0.506
+    },
+    {
+      "flagged": false,
+      "green_fraction": 0.506
+    },
+    {
+      "flagged": false,
+      "green_fraction": 0.506
+    },
+    {
+      "flagged": false,
+      "green_fraction": 0.506
+    },
+    {
+      "flagged": false,
+      "green_fraction": 0.506
+    },
+    {
+      "flagged": false,
+      "green_fraction": 0.506
+    },
+    {
+      "flagged": false,
+      "green_fraction": 0.506
+    },
+    {
+      "flagged": false,
+      "green_fraction": 0.506
+    },
+    {
+      "flagged": false,
+      "green_fraction": 0.506
+    },
+    {
+      "flagged": false,
+      "green_fraction": 0.506
+    },
+    {
+      "flagged": false,
+      "green_fraction": 0.506
+    },
+    {
+      "flagged": false,
+      "green_fraction": 0.506
+    },
+    {
+      "flagged": false,
+      "green_fraction": 0.506
+    },
+    {
+      "flagged": false,
+      "green_fraction": 0.506
+    },
+    {
+      "flagged": false,
+      "green_fraction": 0.506
+    },
+    {
+      "flagged": false,
+      "green_fraction": 0.506
+    },
+    {
+      "flagged": false,
+      "green_fraction": 0.506
+    },
+    {
+      "flagged": false,
+      "green_fraction": 0.506
+    },
+    {
+      "flagged": false,
+      "green_fraction": 0.506
+    },
+    {
+      "error": "rate limit exceeded",
+      "retry_after": 60
+    }
+  ],
+  "after_window_advanced_60s": {
+    "flagged": false,
+    "green_fraction": 0.506
+  },
+  "binary_mode_response": {
+    "flagged": false
+  },
+  "log_contains_score_or_text": false
+}
