@@ -24,11 +24,11 @@ Reports: [Milestone 2 report](reports/milestone-2-report.md) and [policy memo](r
 
 ## Data sources
 
-All the passages come from Project Gutenberg and are public domain in the US: Pride and Prejudice (1342), Frankenstein (84), The Adventures of Sherlock Holmes (1661), Alice's Adventures in Wonderland (11), A Tale of Two Cities (98), Great Expectations (1400). The per-passage sources are in data/manifest.json. The artificial removal example in data/attacks/artificial/original.txt I wrote for this project.
+All the passages come from Project Gutenberg and are public domain in the US: Pride and Prejudice (1342), Frankenstein (84), The Adventures of Sherlock Holmes (1661), Alice's Adventures in Wonderland (11), A Tale of Two Cities (98), Great Expectations (1400). The per-passage sources are in data/manifest.json. The artificial removal example in data/attacks/artificial/original.txt.
 
 ## Contribution statement
 
-This is a solo project by Ian Smaglinski with no other team members. I did all the code, the experiments, the quality reviews and the writing.
+This is a solo project.
 
 - Milestone 1: [46769b4](https://github.com/ISmaglinski/Data-Class/commit/46769b490839ebe29c6ed4a198e6af10712accb6) (detector, data, experiment, results), [a7e9f3c](https://github.com/ISmaglinski/Data-Class/commit/a7e9f3cfc78c5aefce8adb1fbab2b9a4819e718a) (report).
 - Milestone 2: the service, client, attacks, driver, results, report and policy memo, all in the Milestone 2 commit on main.

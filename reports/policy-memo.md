@@ -1,6 +1,6 @@
 # Policy Memo: Deploying the Keyed Word Watermark Detector
 
-To: a hypothetical operator, like a school writing platform | From: Ian Smaglinski | November 20, 2026
+To: memo person | From: Ian Smaglinski | November 29, 2026
 
 ## Recommendation
 
